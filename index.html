@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IGNITE | Cyberpunk Nightclub</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" style="font-size: 1.8rem; text-shadow: 0 0 10px #fff, 0 0 20px rgba(255,255,255,0.5);">MN Corporation</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Global Background Elements -->
+    <div class="light-streak" style="top: 20%; left: 10%;"></div>
+    <div class="light-streak" style="top: 60%; right: 20%; animation-delay: 2s;"></div>
+    <div class="light-streak" style="top: 80%; left: 30%; animation-delay: 1s;"></div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title glide-up">IGNITE YOUR NIGHT</h1>
+            <p class="hero-subtitle glide-up" style="transition-delay: 0.1s;">A premium nightlife experience where music, cocktails, and energy collide.</p>
+            <div class="hero-buttons glide-up" style="transition-delay: 0.2s;">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#contact" class="btn btn-outline">Book Table</a>
+            </div>
+        </div>
+        <div class="neon-divider bottom"></div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="flowing-bg-lines"></div>
+            <div class="container about-grid">
+                <div class="about-image-wrapper glide-up">
+                    <img src="images/neon_bartender.png" alt="Neon Bartender" class="about-image">
+                </div>
+                <div class="about-text glide-up" style="transition-delay: 0.2s;">
+                    <h2 class="section-title cyan">Welcome to IGNITE</h2>
+                    <p class="section-description" style="color:#fff; font-size: 1.3rem; margin-bottom: 1rem;">
+                        — where nightlife becomes an experience.
+                    </p>
+                    <p class="section-description">
+                        Signature cocktails, electric music, and unforgettable nights. Immerse yourself in a cinematic, futuristic atmosphere designed to elevate every moment.
+                    </p>
+                </div>
+            </div>
+            <div class="neon-divider bottom"></div>
+        </section>
+
+        <!-- Signature Drinks / Menu -->
+        <section class="menu section" id="menu">
+            <div class="container">
+                <h2 class="section-title pink text-center glide-up">Signature Cocktails</h2>
+                <div class="menu-grid">
+                    <!-- Drink 1 -->
+                    <div class="drink-card neon-border glide-up" style="transition-delay: 0.1s;">
+                        <div class="drink-image-wrapper">
+                            <img src="images/neon_cocktail_1.png" alt="Cyber Dream">
+                        </div>
+                        <h3 class="drink-name">Cyber Dream</h3>
+                        <p class="drink-desc">Electric purple gin infusion, cyan citrus mist, glowing rim.</p>
+                        <span class="drink-price">₹899</span>
+                    </div>
+                    <!-- Drink 2 -->
+                    <div class="drink-card neon-border glide-up" style="transition-delay: 0.2s;">
+                        <div class="drink-image-wrapper">
+                            <img src="images/neon_cocktail_2.png" alt="Neon Gold">
+                        </div>
+                        <h3 class="drink-name">Neon Gold</h3>
+                        <p class="drink-desc">Smoked bourbon, gold flakes, bright pink hibiscus syrup.</p>
+                        <span class="drink-price">₹1099</span>
+                    </div>
+                    <!-- Drink 3 -->
+                    <div class="drink-card neon-border glide-up" style="transition-delay: 0.3s;">
+                        <div class="drink-image-wrapper">
+                            <img src="images/neon_cocktail_1.png" alt="Plasma Burst">
+                        </div>
+                        <h3 class="drink-name">Plasma Burst</h3>
+                        <p class="drink-desc">Vodka, blue curacao, elderflower, electrified sugar rim.</p>
+                        <span class="drink-price">₹799</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cocktail Explosion Section -->
+        <section class="explosion section" id="explosion">
+            <div class="container text-center">
+                <h2 class="section-title purple glide-up" style="margin-bottom: 2rem;">Crafted to Ignite Your Senses</h2>
+                <div class="explosion-container glide-up" style="transition-delay: 0.2s;">
+                    <div class="central-cocktails">
+                        <img src="images/neon_cocktail_2.png" alt="Bursting Cocktail 1" class="explode-drink left-drink">
+                        <img src="images/neon_cocktail_1.png" alt="Bursting Cocktail Central" class="explode-drink center-drink">
+                        <img src="images/neon_cocktail_2.png" alt="Bursting Cocktail 2" class="explode-drink right-drink">
+                    </div>
+                    <div class="explosion-particles" id="explosion-effect"></div>
+                </div>
+            </div>
+            <div class="neon-divider bottom"></div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+                <h2 class="section-title cyan text-center glide-up">The Experience</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item glide-up" style="transition-delay: 0.1s;"><img src="images/neon_club_interior.png" alt="Vibe 1"></div>
+                    <div class="gallery-item glide-up" style="transition-delay: 0.2s;"><img src="images/neon_bartender.png" alt="Vibe 2"></div>
+                    <div class="gallery-item glide-up" style="transition-delay: 0.3s;"><img src="images/neon_cocktail_1.png" alt="Vibe 3"></div>
+                    <div class="gallery-item glide-up" style="transition-delay: 0.4s;"><img src="images/neon_hero_bg.png" alt="Vibe 4"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location section" id="location">
+             <div class="neon-divider top"></div>
+            <div class="container">
+                <h2 class="section-title purple text-center glide-up">Find Us</h2>
+                <div class="location-card glide-up">
+                    <div class="location-info">
+                        <h3>IGNITE Nightclub & Bar</h3>
+                        <p style="color: var(--color-text-muted); font-size: 1.1rem; margin-bottom: 2rem;">
+                            Link Road, Arera Hills<br>
+                            Bhopal, Madhya Pradesh 462011<br>
+                            India
+                        </p>
+                        <a href="#" class="btn btn-outline" style="align-self: flex-start;">Get Directions</a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps?q=Arera+Hills+Bhopal&output=embed" width="100%" height="350" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container text-center glide-up">
+                <h2 class="section-title pink">VIP Reservations</h2>
+                <p class="section-description mx-auto mb-4" style="max-width: 600px;">Secure your place in the most electrifying venue in the city.</p>
+                <div class="contact-details">
+                    <a href="tel:+919179123802" class="contact-link">+91 9179123802</a>
+                    <a href="#" class="contact-link">@mncorporation</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+            <div class="footer-brand">
+                <h2>MN Corporation</h2>
+            </div>
+            <div style="display: flex; gap: 1rem;">
+                <a href="#" class="social-icon">IN</a>
+                <a href="#" class="social-icon">FB</a>
+                <a href="#" class="social-icon">X</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>@2026 MN Corporation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
